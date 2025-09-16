@@ -1,0 +1,14 @@
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\bin\Debug\net8.0\Crypto_lab2.exe
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\bin\Debug\net8.0\Crypto_lab2.deps.json
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\bin\Debug\net8.0\Crypto_lab2.runtimeconfig.json
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\bin\Debug\net8.0\Crypto_lab2.dll
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\bin\Debug\net8.0\Crypto_lab2.pdb
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\obj\Debug\net8.0\Crypto_lab2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\obj\Debug\net8.0\Crypto_lab2.AssemblyInfoInputs.cache
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\obj\Debug\net8.0\Crypto_lab2.AssemblyInfo.cs
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\obj\Debug\net8.0\Crypto_lab2.csproj.CoreCompileInputs.cache
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\obj\Debug\net8.0\Crypto_lab2.dll
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\obj\Debug\net8.0\refint\Crypto_lab2.dll
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\obj\Debug\net8.0\Crypto_lab2.pdb
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\obj\Debug\net8.0\Crypto_lab2.genruntimeconfig.cache
+C:\Users\vvrak\source\repos\Crypto_lab2\Crypto_lab2\obj\Debug\net8.0\ref\Crypto_lab2.dll
